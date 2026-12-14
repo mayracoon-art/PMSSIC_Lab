@@ -8,8 +8,8 @@
 
 <font size="3"> - 實驗室目前招募 碩博士研究生與大學專題生 </font> <br>
 <font size="3"> - 不要求你一開始就什麼都會。只要你有耐心願意學、願意深度思考、願意磨練技術累積經驗，把一個電路從「不會」做到「能動」，我們都歡迎你。對具有熱忱肯花時間自我學習的人，類比、混訊IC設計不會有太大的問題 </font> <br>
-<font size="3"> - 歡迎對電源IC設計(1)、類比IC設計(2)和混訊IC設計(3)與有熱忱的同學加入 </font> <br>
-<font size="3"> - 如果是只有數位IC設計(4)和AI應用基礎(5)的人，若對數位控制PMIC、Digital-Assisted Analog IC、Digital PLL、Sensors和Data Converters的數位校正和補償、AI輔助PMIC或Mixed-Signal IC設計，以上內容有興趣且願意學習Virtuoso AMS混訊設計流程，也歡迎您提供自身背景資訊與未來方向，並來信詢問 </font> <br>
+<font size="3"> - 歡迎對電源IC設計、類比IC設計和混訊IC設計與有熱忱的同學加入 </font> <br>
+<font size="3"> - 如果是只有數位IC設計和AI應用基礎的人，若對數位控制PMIC、Digital-Assisted Analog IC、Digital PLL、Sensors和Data Converters的數位校正和補償、AI輔助PMIC或Mixed-Signal IC設計，以上內容有興趣且願意學習Virtuoso AMS混訊設計流程，也歡迎您提供自身背景資訊與未來方向，並來信詢問 </font> <br>
 <font size="3"> - 也歡迎主動聯繫我們了解更多研究方向與招生資訊 </font> <br>
 
 Projects <br>
