@@ -12,8 +12,7 @@
 <font size="3"> - 如果是只有數位IC設計和AI應用基礎的人，若對數位控制PMIC、Digital-Assisted Analog IC、Digital PLL、Sensors和Data Converters的數位校正和補償、AI輔助PMIC或Mixed-Signal IC設計，以上內容有興趣且願意學習Virtuoso AMS混訊設計流程，也歡迎您提供自身背景資訊與未來方向，並來信詢問 </font> <br>
 <font size="3"> - 也歡迎主動聯繫我們了解更多研究方向與招生資訊 </font> <br>
 
-<font size="4"> - 補充說明： </font> <br>
-<font size="4"> AI技術發展已逐漸成熟，請同學善用AI工具補助你思考、釐清觀念、閱讀和整理論文、軟體工具操作、Paper撰寫，但也請去了解AI工具的侷限性，若能善用工具和培養獨立思辨能力，類比IC設計工程師的養成時間是可縮短 </font> <br>
+<font size="4"> - ★補充說明： AI技術發展已逐漸成熟，請同學善用AI工具補助你思考、釐清觀念、閱讀和整理論文、軟體工具操作、Paper撰寫，但也請去了解AI工具的侷限性，若能善用工具和培養獨立思辨能力，類比IC設計工程師的養成時間是可縮短 </font> <br>
 
 Projects <br>
 ============
